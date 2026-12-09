@@ -1,0 +1,98 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "version": "1.0.0",
+  "source": "https://easyshiftcalendar.com/",
+  "shiftCodes": {
+    "D": "Day Shift (12h)",
+    "N": "Night Shift (12h)",
+    "24": "24-Hour Duty Shift",
+    "O": "Off Day"
+  },
+  "presets": [
+    {
+      "id": "dupont",
+      "name": "DuPont 12-Hour (28-Day)",
+      "cycleDays": 28,
+      "shiftHours": 12,
+      "avgWeeklyHours": 42,
+      "crews": ["Crew A", "Crew B", "Crew C", "Crew D"],
+      "crewOffsets": [0, 7, 14, 21],
+      "sequence": [
+        "N", "N", "N", "N", "O", "O", "O",
+        "D", "D", "D", "O", "N", "N", "N",
+        "O", "O", "O", "D", "D", "D", "D",
+        "O", "O", "O", "O", "O", "O", "O"
+      ],
+      "summary": "4 nights, 3 off, 3 days, 1 off, 3 nights, 3 off, 4 days, 7 off.",
+      "previewUrl": "https://easyshiftcalendar.com/dupont-schedule/"
+    },
+    {
+      "id": "pitman",
+      "name": "Pitman 2-2-3 (14-Day Fixed)",
+      "cycleDays": 14,
+      "shiftHours": 12,
+      "avgWeeklyHours": 42,
+      "crews": ["Crew A (Days)", "Crew B (Days)", "Crew C (Nights)", "Crew D (Nights)"],
+      "crewOffsets": [0, 7, 0, 7],
+      "sequence": [
+        "D", "D", "O", "O", "D", "D", "D",
+        "O", "O", "D", "D", "O", "O", "O"
+      ],
+      "summary": "2 on, 2 off, 3 on, 2 off, 2 on, 3 off with every other weekend off.",
+      "previewUrl": "https://easyshiftcalendar.com/pitman-schedule/"
+    },
+    {
+      "id": "2-2-3",
+      "name": "2-2-3 Rotating (28-Day)",
+      "cycleDays": 28,
+      "shiftHours": 12,
+      "avgWeeklyHours": 42,
+      "crews": ["Crew A", "Crew B", "Crew C", "Crew D"],
+      "crewOffsets": [0, 7, 14, 21],
+      "sequence": [
+        "D", "D", "O", "O", "D", "D", "D",
+        "O", "O", "D", "D", "O", "O", "O",
+        "N", "N", "O", "O", "N", "N", "N",
+        "O", "O", "N", "N", "O", "O", "O"
+      ],
+      "summary": "Alternates 2 weeks of 2-2-3 days with 2 weeks of 2-2-3 nights.",
+      "previewUrl": "https://easyshiftcalendar.com/2-2-3-schedule/"
+    },
+    {
+      "id": "24-48",
+      "name": "24/48 Firefighter & EMS (3-Day)",
+      "cycleDays": 3,
+      "shiftHours": 24,
+      "avgWeeklyHours": 56,
+      "crews": ["A-Shift", "B-Shift", "C-Shift"],
+      "crewOffsets": [0, 1, 2],
+      "sequence": ["24", "O", "O"],
+      "summary": "24 hours on duty followed by 48 hours off across 3 platoons.",
+      "previewUrl": "https://easyshiftcalendar.com/24-48-schedule/"
+    },
+    {
+      "id": "48-96",
+      "name": "48/96 Firefighter & EMS (6-Day)",
+      "cycleDays": 6,
+      "shiftHours": 24,
+      "avgWeeklyHours": 56,
+      "crews": ["A-Shift", "B-Shift", "C-Shift"],
+      "crewOffsets": [0, 2, 4],
+      "sequence": ["24", "24", "O", "O", "O", "O"],
+      "summary": "48 consecutive hours on duty followed by 96 hours off.",
+      "previewUrl": "https://easyshiftcalendar.com/"
+    },
+    {
+      "id": "4-on-4-off",
+      "name": "4-On / 4-Off (8-Day)",
+      "cycleDays": 8,
+      "shiftHours": 12,
+      "avgWeeklyHours": 42,
+      "crews": ["Crew A", "Crew B"],
+      "crewOffsets": [0, 4],
+      "sequence": ["D", "D", "D", "D", "O", "O", "O", "O"],
+      "summary": "4 consecutive 12-hour shifts followed by 4 consecutive days off.",
+      "previewUrl": "https://easyshiftcalendar.com/"
+    }
+  ]
+}
